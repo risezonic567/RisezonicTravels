@@ -1,0 +1,63 @@
+# risezonictravel.com — FTP DRY RUN only (NO files uploaded to live server)
+# Trigger: GitHub → Actions → "RisezonicTravels FTP Dry Run" → Run workflow
+# Password = GitHub secret FTP_PASSWORD only (this repo).
+
+name: RisezonicTravels FTP Dry Run
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ftp-dry-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: NPM INSTALL
+        run: npm ci
+
+      - name: BUILD REACT APP
+        run: npm run build
+
+      - name: FTP dry-run (lists changes, does NOT upload)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ftp.risezonictravel.com
+          username: deployrisezonictravel.com@risezonictravel.com
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: dist/
+          # FTP user home = public_html → server-dir is /
+          server-dir: /
+          dry-run: true
+          dangerous-clean-slate: false
+          log-level: verbose
+          security: loose
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/node_modules/**/.*
+            dist/**
+            dist.zip
+            **/*.zip
+            Images/**
+            logo/**
+            mice/**
+            micebanner/**
+            Package/**
+            pdf/**
+            Services/**
+            ServicesImages/**
+            video/**
+            india.risezonictravel.com/**
+            .well-known/**
+            .ftpquota

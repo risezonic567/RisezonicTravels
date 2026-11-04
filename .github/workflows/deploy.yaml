@@ -1,0 +1,65 @@
+# risezonictravel.com — FTP deploy
+# SAFETY: dry-run TRUE + push DISABLED until dry-run verified.
+
+name: RisezonicTravels FTP Deploy
+
+on:
+  workflow_dispatch:
+  # DISABLED until dry-run is verified — then uncomment:
+  # push:
+  #   branches:
+  #     - main
+
+jobs:
+  ftp-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: NPM INSTALL
+        run: npm ci
+
+      - name: BUILD REACT APP
+        run: npm run build
+
+      - name: Deploy by FTP (check dry-run flag!)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ftp.risezonictravel.com
+          username: deployrisezonictravel.com@risezonictravel.com
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: dist/
+          server-dir: /
+          dry-run: true
+          dangerous-clean-slate: false
+          log-level: standard
+          security: loose
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            **/node_modules/**/.*
+            dist/**
+            dist.zip
+            **/*.zip
+            Images/**
+            logo/**
+            mice/**
+            micebanner/**
+            Package/**
+            pdf/**
+            Services/**
+            ServicesImages/**
+            video/**
+            india.risezonictravel.com/**
+            .well-known/**
+            .ftpquota
