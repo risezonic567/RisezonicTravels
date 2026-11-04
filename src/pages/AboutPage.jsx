@@ -128,8 +128,7 @@ export default function HeroSection () {
           About Us
         </h2>
         <p className='text-md max-w-2xl text-gray-500 font-semibold mx-auto sm:text-base opacity-90'>
-           {/* Discover who we are and why thousands of travelers trust us for their journeys. */}
-           Experience seamless business travel with our premium corporate solutions
+           Discover who we are and why thousands of travelers trust us for their journeys.
         </p>
       </section>
 
