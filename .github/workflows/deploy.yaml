@@ -1,14 +1,12 @@
-# risezonictravel.com — FTP deploy
-# SAFETY: dry-run TRUE + push DISABLED until dry-run verified.
+# risezonictravel.com — FTP deploy (LIVE)
 
 name: RisezonicTravels FTP Deploy
 
 on:
   workflow_dispatch:
-  # DISABLED until dry-run is verified — then uncomment:
-  # push:
-  #   branches:
-  #     - main
+  push:
+    branches:
+      - main
 
 jobs:
   ftp-deploy:
@@ -40,7 +38,7 @@ jobs:
           port: 21
           local-dir: dist/
           server-dir: /
-          dry-run: true
+          dry-run: false
           dangerous-clean-slate: false
           log-level: standard
           security: loose
