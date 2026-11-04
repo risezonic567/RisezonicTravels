@@ -29,7 +29,8 @@ jobs:
       - name: FTP dry-run (lists changes, does NOT upload)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ftp.risezonictravel.com
+          # ftp.risezonictravel.com has no DNS — use cPanel server hostname
+          server: sg2plzcpnl489588.prod.sin2.secureserver.net
           username: deployrisezonictravel.com@risezonictravel.com
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
