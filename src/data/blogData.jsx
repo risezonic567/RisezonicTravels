@@ -3339,8 +3339,8 @@ When you're ready to book, get in touch with <a href="https://www.risezonictrave
     likes: 120,
     popularScore: 96 * 2 + 950,
 
-    image: "/blogImages/blogImage14/Travel Planning at Home.png",
-    coverImage: "/blogImages/blogImage14/Travel Planning at Home.png",
+    image: "/blogImages/blogImage16/Travel Planning at Home.png",
+    coverImage: "/blogImages/blogImage16/Travel Planning at Home.png",
 
     tags: [
       "Outstation Cab",
@@ -3358,7 +3358,7 @@ When you're ready to book, get in touch with <a href="https://www.risezonictrave
 
 <p>
   <img
-        src="/blogImages/blogImage14/Travel Planning at Home.png"
+        src="/blogImages/blogImage16/Travel Planning at Home.png"
         alt="Travel Planning at Home"
         class="w-full rounded-xl shadow mb-6 "
       />
@@ -3417,7 +3417,7 @@ A well-planned delhi to manali cab trip is one of the most relaxed ways to see t
 </p>
 
 <img
-        src="/blogImages/blogImage14/Relaxed Road Trip Portrait.png"
+        src="/blogImages/blogImage16/Relaxed Road Trip Portrait.png"
         alt="Relaxed Road Trip Portrait"
         class="w-full rounded-xl shadow mb-6 mt-4"
       />
@@ -3448,7 +3448,7 @@ If you're not sure where to go, pick based on how many days you have. Under two 
 </p>
 
 <img
-        src="/blogImages/blogImage14/Mountain Road Adventure Portrait.png"
+        src="/blogImages/blogImage16/Mountain Road Adventure Portrait.png"
         alt="Mountain Road Adventure Portrait"
         class="w-full rounded-xl shadow mb-6 mt-4"
       />
