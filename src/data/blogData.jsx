@@ -3537,196 +3537,140 @@ Ready for your next drive? Contact <a href="https://www.risezonictravel.com/" cl
       "https://www.risezonictravel.com/blog/flight-ticket-cancellation-charges-india-refund-rules-how-to-avoid-fees",
 
     title: "Flight Ticket Cancellation Charges in India: Refund Rules & How to Avoid Fees",
-    category: "Flight Booking",
+    category: "Travel",
     date: "2026-12-19",
     author: "Risezonic Travel Team",
     authorAvatar: "/images/Logo/risezoniclogo.png",
 
     readingTime: "10 min read",
-    views: 1100,
-    likes: 115,
-    popularScore: 0,
+    views: 950,
+    likes: 120,
+    popularScore: 96 * 2 + 950,
 
     image: "/blogImages/blogImage17/Worried Traveller Booking a Flight.png",
     coverImage: "/blogImages/blogImage17/Worried Traveller Booking a Flight.png",
 
-    tags: ["Flight Cancellation", "DGCA Rules", "Refund Policy"],
+    tags: [
+      "Flight Cancellation",
+      "DGCA Rules",
+      "Refund Policy",
+      "Travel Tips",
+    ],
 
     excerpt:
       "Plans change. A meeting gets pushed, someone in the family falls ill, or you spot a cheaper fare an hour after paying for yours. Whatever the reason, the first thing on your mind is usually the same: how much am I going to lose?",
 
-    relatedPosts: [1, 3],
-
-    schema: {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "BlogPosting",
-          "@id": "https://www.risezonictravel.com/blog/flight-ticket-cancellation-charges-india-refund-rules-how-to-avoid-fees#article",
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://www.risezonictravel.com/blog/flight-ticket-cancellation-charges-india-refund-rules-how-to-avoid-fees"
-          },
-          "headline": "Flight Ticket Cancellation Charges in India: Refund Rules & How to Avoid Fees",
-          "description": "Know flight ticket cancellation charges India, DGCA refund rules, IndiGo cancellation charges and how to cancel flight ticket easily with Risezonic Travel.",
-          "image": "https://www.risezonictravel.com/blogImages/blogImage17/Worried Traveller Booking a Flight.png",
-          "author": {
-            "@type": "Organization",
-            "name": "Risezonic Travel Team"
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": "Risezonic Travel",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://www.risezonictravel.com/images/Logo/risezoniclogo.png"
-            }
-          },
-          "datePublished": "2026-12-19",
-          "dateModified": "2026-12-19"
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.risezonictravel.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Blog",
-              "item": "https://www.risezonictravel.com/blog"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Flight Ticket Cancellation Charges in India: Refund Rules & How to Avoid Fees",
-              "item": "https://www.risezonictravel.com/blog/flight-ticket-cancellation-charges-india-refund-rules-how-to-avoid-fees"
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How much are flight ticket cancellation charges in India?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "There’s no single fixed amount. The fee depends on the airline, the fare, the route and how soon you’re flying. Check the airline’s fee table or ask your agent before you cancel."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What are the DGCA refund rules for cancellations?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The main points are a 48-hour look-in window after booking, a 14-working-day refund deadline for agent and portal bookings, and a full refund of statutory taxes. Conditions apply, so read the details for your own booking."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I cancel a flight ticket I booked online?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Log in to the website or app where you booked, open your booking and choose cancel. Check the refund amount before you confirm, and keep the confirmation email."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Are IndiGo cancellation charges the same for every ticket?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. They change with the fare type, the route and the time left before departure. IndiGo publishes the current amounts on its website."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How long does a refund take?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Direct bookings are usually quicker. If you bought through an agent or a portal, the airline is expected to finish the refund within 14 working days."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Do I get a refund if the airline cancels my flight?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. If the airline cancels, you should be offered a full refund or another flight, without a cancellation fee."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can Risezonic Travel help me with a cancellation?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. The team can explain the charges, handle the cancellation and follow up on your refund, so you don’t have to do the chasing yourself."
-              }
-            }
-          ]
-        }
-      ]
-    },
+    relatedPosts: [8, 11],
 
     content: `
-    <p>Plans change. A meeting gets pushed, someone in the family falls ill, or you spot a cheaper fare an hour after paying for yours. Whatever the reason, the first thing on your mind is usually the same: how much am I going to lose?</p>
-    <p class="mt-3">The honest answer is that it depends on your airline, your fare and how close you are to the flight. In this guide we go through the flight ticket cancellation charges India travellers usually run into, what the new DGCA rules say about refunds, and a few habits that can keep money in your pocket. We’ve also added advice from the <a href="https://www.risezonictravel.com/" class="text-blue-600 underline">Risezonic Travel</a> team, who deal with cancellations and refunds for customers every week.</p>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">Flight Ticket Cancellation Charges India: What You Actually Pay</h2>
-    <p>When you cancel, the airline holds back a cancellation fee and sends the rest of your money back. It sounds simple, but a few things decide how big that fee is.</p>
-    <p class="mt-3">First, your fare type. Cheap, restricted fares tend to carry heavy fees, while flexible fares cost more at the start and go easier on you later. Second, timing: the nearer you are to departure, the more you’re likely to be charged. International tickets often follow a different fee structure from domestic ones. And where you cancel matters too, because going through an agent or the airline’s call centre can add a service charge on top.</p>
-    <p class="mt-3">Here’s the part many people miss. On a cheap fare, the cancellation charge can come close to the price of the ticket itself. So before you tap cancel, look at the fee on screen. Sometimes changing your travel date works out cheaper than cancelling outright.</p>
+<p>
+  <img
+        src="/blogImages/blogImage17/Worried Traveller Booking a Flight.png"
+        alt="Worried Traveller Booking a Flight"
+        class="w-full rounded-xl shadow mb-6 "
+      />
+Plans change. A meeting gets pushed, someone in the family falls ill, or you spot a cheaper fare an hour after paying for yours. Whatever the reason, the first thing on your mind is usually the same: how much am I going to lose?
+</p>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">DGCA Refund Rules: What Has Changed for Passengers</h2>
-    <p>The regulator has made things a little easier for flyers. The revised <a href="https://www.risezonictravel.com/refund-policy" class="text-blue-600 underline">DGCA refund rules</a> were issued on 24 February 2026 and came into force on 26 March 2026. Here is what matters most:</p>
-    <ul class="list-disc ml-6 space-y-2 mt-3">
-      <li><b>A 48-hour “look-in” window.</b> After booking, you can cancel or change a ticket within 48 hours without paying an extra charge, apart from any fare difference. This applies when the flight is at least 7 days away for domestic travel, or 15 days away for international travel.</li>
-      <li><b>Quicker refunds.</b> For tickets bought through a travel agent or an online portal, the airline is responsible for finishing the refund within 14 working days. Credit card refunds are expected within about 7 working days.</li>
-      <li><b>Taxes come back.</b> Statutory taxes and passenger charges are refundable even on non-refundable fares.</li>
-      <li><b>Free name corrections.</b> Spot a spelling mistake within 24 hours of booking directly with the airline, and it shouldn’t cost you extra to fix.</li>
-      <li><b>Credit shell is your choice.</b> You can ask for one, but nobody should push you into it.</li>
-    </ul>
-    <p class="mt-3">These rules are worth bookmarking, because plenty of travellers still pay fees they could have skipped. If you’ve just booked and noticed a mistake, move fast. The first two days are your best chance.</p>
+<br/>
 
-    <img src="/blogImages/blogImage17/Family Travel Consultation at a Modern Agency.png" alt="Family Travel Consultation at a Modern Agency" class="w-full rounded-xl shadow mb-6 " />
+<p>
+The honest answer is that it depends on your airline, your fare and how close you are to the flight. In this guide we go through the flight ticket cancellation charges India travellers usually run into, what the new DGCA rules say about refunds, and a few habits that can keep money in your pocket. We've also added advice from the <a href="https://www.risezonictravel.com/" class="text-blue-500 font-bold">Risezonic Travel</a> team, who deal with cancellations and refunds for customers every week.
+</p>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">How to Cancel Flight Ticket Without the Stress</h2>
-    <p>If you’re wondering  <a href="https://www.risezonictravel.com/cancellation-policy" class="text-blue-600 underline">how to cancel flight ticket</a> bookings properly, the process is much the same wherever you booked.</p>
-    <p class="mt-3">Start by keeping your booking reference (PNR) and the email you used close by. Then log in to the airline’s website or app, or to the portal or agent you bought from, and open “Manage booking.” Choose the cancel option, and read the refund amount and the fee before you confirm anything. Once you’ve confirmed, save the cancellation email and the reference number, and make a note of the date your refund is promised.</p>
-    <p class="mt-3">One small tip: cancel through the same channel you booked on. If you booked through an agent, the airline usually sends the money to the agent first, and that can slow things down. With Risezonic Travel, you can talk to a real person who keeps an eye on the refund for you, so you don’t have to keep chasing it.</p>
+<h2 class="text-2xl font-bold mt-10 mb-4">Flight Ticket Cancellation Charges India: What You Actually Pay</h2>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">IndiGo Cancellation Charges: What to Keep in Mind</h2>
-    <p>A lot of Indian travellers fly IndiGo, so it’s no surprise that <a href="https://www.risezonictravel.com/flights" class="text-blue-600 underline">IndiGo cancellation charges</a> are among the most searched topics. There’s no single flat fee. What you pay depends on your fare type, the route and how many hours or days remain before departure.</p>
-    <p class="mt-3">A few practical points help here. IndiGo’s own fee tables are the only reliable source, since the amounts get updated from time to time, so check them on the day you cancel. The airline’s app or website is usually cheaper than calling the call centre, which has carried an extra per-person fee in the past. Taxes and airport fees are generally returned. And if IndiGo itself cancels your flight, you should be offered a full refund or a free alternative flight, with no cancellation fee at all.</p>
-    <p class="mt-3">If the numbers on your screen look odd, take a screenshot and ask your agent before you confirm.</p>
+<p>When you cancel, the airline holds back a cancellation fee and sends the rest of your money back. It sounds simple, but a few things decide how big that fee is.</p>
 
-    <img src="/blogImages/blogImage17/Airport Check-In Assistance.png" alt="Airport Check-In Assistance" class="w-full rounded-xl shadow mb-6 " />
+<p class="mt-3">First, your fare type. Cheap, restricted fares tend to carry heavy fees, while flexible fares cost more at the start and go easier on you later. Second, timing: the nearer you are to departure, the more you're likely to be charged. International tickets often follow a different fee structure from domestic ones. And where you cancel matters too, because going through an agent or the airline's call centre can add a service charge on top.</p>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">How to Avoid Cancellation Fees</h2>
-    <p>You can’t always avoid cancelling, but you can often soften the blow.</p>
-    <p class="mt-3">Make use of the 48-hour window if you’ve booked the wrong date or double-booked. For trips that are still uncertain, a flexible fare is worth considering, because the extra cost is often smaller than a single cancellation fee. If your plans only shift slightly, try changing the date instead of cancelling, since that can cost less. It also helps to book only once your plan is firm, so if approvals are still pending, wait a day or two.</p>
-    <p class="mt-3">Travel insurance is another option, as some policies cover cancellations for specific reasons. And if you do have to cancel, do it early, because fees climb as departure gets closer. Whatever happens, keep your proof: emails, screenshots and reference numbers will save you if there’s a dispute later.</p>
+<p class="mt-3">Here's the part many people miss. On a cheap fare, the cancellation charge can come close to the price of the ticket itself. So before you tap cancel, look at the fee on screen. Sometimes changing your travel date works out cheaper than cancelling outright.</p>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">Why Travellers Choose Risezonic Travel for Bookings and Refunds</h2>
-    <p>Cancelling is never fun, and waiting for a refund is worse. At Risezonic Travel, the team walks you through the fees before you confirm anything, suggests a date change when that’s the cheaper route, and stays on the airline’s case until your money is back.</p>
-    <p class="mt-3">That kind of help matters most for families and corporate teams. Instead of working through fare rules on your own, you have someone to call who knows how the system works.</p>
+<h2 class="text-2xl font-bold mt-10 mb-4">DGCA Refund Rules: What Has Changed for Passengers</h2>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">Frequently Asked Questions</h2>
-    <p class="mt-3"><b>How much are flight ticket cancellation charges in India?</b><br/>There’s no single fixed amount. The fee depends on the airline, the fare, the route and how soon you’re flying. Check the airline’s fee table or ask your agent before you cancel.</p>
-    <p class="mt-3"><b>What are the DGCA refund rules for cancellations?</b><br/>The main points are a 48-hour look-in window after booking, a 14-working-day refund deadline for agent and portal bookings, and a full refund of statutory taxes. Conditions apply, so read the details for your own booking.</p>
-    <p class="mt-3"><b>How do I cancel a flight ticket I booked online?</b><br/>Log in to the website or app where you booked, open your booking and choose cancel. Check the refund amount before you confirm, and keep the confirmation email.</p>
-    <p class="mt-3"><b>Are IndiGo cancellation charges the same for every ticket?</b><br/>No. They change with the fare type, the route and the time left before departure. IndiGo publishes the current amounts on its website.</p>
-    <p class="mt-3"><b>How long does a refund take?</b><br/>Direct bookings are usually quicker. If you bought through an agent or a portal, the airline is expected to finish the refund within 14 working days.</p>
-    <p class="mt-3"><b>Do I get a refund if the airline cancels my flight?</b><br/>Yes. If the airline cancels, you should be offered a full refund or another flight, without a cancellation fee.</p>
-    <p class="mt-3"><b>Can Risezonic Travel help me with a cancellation?</b><br/>Yes. The team can explain the charges, handle the cancellation and follow up on your refund, so you don’t have to do the chasing yourself.</p>
+<p>The regulator has made things a little easier for flyers. The revised <a href="https://www.risezonictravel.com/refund-policy" class="text-blue-500 font-bold">DGCA refund rules</a> were issued on 24 February 2026 and came into force on 26 March 2026. Here is what matters most:</p>
+<ul class="list-disc ml-6 space-y-1">
+  <li><b>A 48-hour "look-in" window.</b> After booking, you can cancel or change a ticket within 48 hours without paying an extra charge, apart from any fare difference. This applies when the flight is at least 7 days away for domestic travel, or 15 days away for international travel.</li>
+  <li><b>Quicker refunds.</b> For tickets bought through a travel agent or an online portal, the airline is responsible for finishing the refund within 14 working days. Credit card refunds are expected within about 7 working days.</li>
+  <li><b>Taxes come back.</b> Statutory taxes and passenger charges are refundable even on non-refundable fares.</li>
+  <li><b>Free name corrections.</b> Spot a spelling mistake within 24 hours of booking directly with the airline, and it shouldn't cost you extra to fix.</li>
+  <li><b>Credit shell is your choice.</b> You can ask for one, but nobody should push you into it.</li>
+</ul>
 
-    <h2 class="text-2xl font-bold mt-10 mb-4">Final Thoughts</h2>
-    <p>Nobody likes paying to cancel, but knowing the rules takes a lot of the sting out. Understand your fare, use the 48-hour window, cancel early and keep your paperwork in order.</p>
-    <p class="mt-3">And if you’d rather leave the details to someone else, talk to <a href="https://www.risezonictravel.com/contact-us" class="text-blue-600 underline">Risezonic Travel</a> and plan your next trip with a bit more peace of mind.</p>
+<p class="mt-3">These rules are worth bookmarking, because plenty of travellers still pay fees they could have skipped. If you've just booked and noticed a mistake, move fast. The first two days are your best chance.</p>
+
+<img
+        src="/blogImages/blogImage17/Family Travel Consultation at a Modern Agency.png"
+        alt="Family Travel Consultation at a Modern Agency"
+        class="w-full rounded-xl shadow mb-6 mt-4"
+      />
+
+<h2 class="text-2xl font-bold mt-10 mb-4">How to Cancel Flight Ticket Without the Stress</h2>
+
+<p>If you're wondering <a href="https://www.risezonictravel.com/cancellation-policy" class="text-blue-500 font-bold">how to cancel flight ticket</a> bookings properly, the process is much the same wherever you booked.</p>
+
+<p class="mt-3">Start by keeping your booking reference (PNR) and the email you used close by. Then log in to the airline's website or app, or to the portal or agent you bought from, and open "Manage booking." Choose the cancel option, and read the refund amount and the fee before you confirm anything. Once you've confirmed, save the cancellation email and the reference number, and make a note of the date your refund is promised.</p>
+
+<p class="mt-3">One small tip: cancel through the same channel you booked on. If you booked through an agent, the airline usually sends the money to the agent first, and that can slow things down. With Risezonic Travel, you can talk to a real person who keeps an eye on the refund for you, so you don't have to keep chasing it.</p>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">IndiGo Cancellation Charges: What to Keep in Mind</h2>
+
+<p>A lot of Indian travellers fly IndiGo, so it's no surprise that <a href="https://www.risezonictravel.com/flights" class="text-blue-500 font-bold">IndiGo cancellation charges</a> are among the most searched topics. There's no single flat fee. What you pay depends on your fare type, the route and how many hours or days remain before departure.</p>
+
+<p class="mt-3">A few practical points help here. IndiGo's own fee tables are the only reliable source, since the amounts get updated from time to time, so check them on the day you cancel. The airline's app or website is usually cheaper than calling the call centre, which has carried an extra per-person fee in the past. Taxes and airport fees are generally returned. And if IndiGo itself cancels your flight, you should be offered a full refund or a free alternative flight, with no cancellation fee at all.</p>
+
+<p class="mt-3">If the numbers on your screen look odd, take a screenshot and ask your agent before you confirm.</p>
+
+<img
+        src="/blogImages/blogImage17/Airport Check-In Assistance.png"
+        alt="Airport Check-In Assistance"
+        class="w-full rounded-xl shadow mb-6 mt-4"
+      />
+
+<h2 class="text-2xl font-bold mt-10 mb-4">How to Avoid Cancellation Fees</h2>
+
+<p>You can't always avoid cancelling, but you can often soften the blow.</p>
+
+<p class="mt-3">Make use of the 48-hour window if you've booked the wrong date or double-booked. For trips that are still uncertain, a flexible fare is worth considering, because the extra cost is often smaller than a single cancellation fee. If your plans only shift slightly, try changing the date instead of cancelling, since that can cost less. It also helps to book only once your plan is firm, so if approvals are still pending, wait a day or two.</p>
+
+<p class="mt-3">Travel insurance is another option, as some policies cover cancellations for specific reasons. And if you do have to cancel, do it early, because fees climb as departure gets closer. Whatever happens, keep your proof: emails, screenshots and reference numbers will save you if there's a dispute later.</p>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Why Travellers Choose Risezonic Travel for Bookings and Refunds</h2>
+
+<p>Cancelling is never fun, and waiting for a refund is worse. At Risezonic Travel, the team walks you through the fees before you confirm anything, suggests a date change when that's the cheaper route, and stays on the airline's case until your money is back.</p>
+
+<p class="mt-3">That kind of help matters most for families and corporate teams. Instead of working through fare rules on your own, you have someone to call who knows how the system works.</p>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+
+<h3 class="font-semibold mt-4 mb-2">1. How much are flight ticket cancellation charges in India?</h3>
+<p>There's no single fixed amount. The fee depends on the airline, the fare, the route and how soon you're flying. Check the airline's fee table or ask your agent before you cancel.</p>
+
+<h3 class="font-semibold mt-4 mb-2">2. What are the DGCA refund rules for cancellations?</h3>
+<p>The main points are a 48-hour look-in window after booking, a 14-working-day refund deadline for agent and portal bookings, and a full refund of statutory taxes. Conditions apply, so read the details for your own booking.</p>
+
+<h3 class="font-semibold mt-4 mb-2">3. How do I cancel a flight ticket I booked online?</h3>
+<p>Log in to the website or app where you booked, open your booking and choose cancel. Check the refund amount before you confirm, and keep the confirmation email.</p>
+
+<h3 class="font-semibold mt-4 mb-2">4. Are IndiGo cancellation charges the same for every ticket?</h3>
+<p>No. They change with the fare type, the route and the time left before departure. IndiGo publishes the current amounts on its website.</p>
+
+<h3 class="font-semibold mt-4 mb-2">5. How long does a refund take?</h3>
+<p>Direct bookings are usually quicker. If you bought through an agent or a portal, the airline is expected to finish the refund within 14 working days.</p>
+
+<h3 class="font-semibold mt-4 mb-2">6. Do I get a refund if the airline cancels my flight?</h3>
+<p>Yes. If the airline cancels, you should be offered a full refund or another flight, without a cancellation fee.</p>
+
+<h3 class="font-semibold mt-4 mb-2">7. Can Risezonic Travel help me with a cancellation?</h3>
+<p>Yes. The team can explain the charges, handle the cancellation and follow up on your refund, so you don't have to do the chasing yourself.</p>
+
+<h2 class="text-2xl font-bold mt-10 mb-4">Final Thoughts</h2>
+
+<p>Nobody likes paying to cancel, but knowing the rules takes a lot of the sting out. Understand your fare, use the 48-hour window, cancel early and keep your paperwork in order.</p>
+
+<p class="mt-3">And if you'd rather leave the details to someone else, talk to <a href="https://www.risezonictravel.com/contact-us" class="text-blue-500 font-bold">Risezonic Travel</a> and plan your next trip with a bit more peace of mind.</p>
+
 `,
   },
 
